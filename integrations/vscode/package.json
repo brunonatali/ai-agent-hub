@@ -1,0 +1,16 @@
+﻿{
+  "name": "agenthub-vscode",
+  "displayName": "AgentHub VS Code",
+  "description": "Resolve AGENTS.md composition into a single context file",
+  "version": "0.1.0",
+  "publisher": "local",
+  "engines": { "vscode": "^1.90.0" },
+  "categories": ["Other"],
+  "activationEvents": ["onCommand:agenthub.useAgents"],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      { "command": "agenthub.useAgents", "title": "AgentHub: Use Agents" }
+    ]
+  }
+}

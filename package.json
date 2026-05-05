@@ -1,0 +1,18 @@
+﻿{
+  "name": "ai-agent-hub",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "agenthub": "src/agenthub.mjs"
+  },
+  "scripts": {
+    "lint": "node src/agenthub.mjs check",
+    "agenthub": "node src/agenthub.mjs",
+    "demo": "node src/agenthub.mjs use reviewer,tester --print"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
